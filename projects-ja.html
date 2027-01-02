@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>プロジェクト – 任 艶璋（Yanzhang Ren）</title>
+<meta name="description" content="VeroDepthの手法の説明と、シーメンス、インテル、バイエルでの開発。AIダッシュボード、エージェント向けツール、マルチモーダルモデルの学習、製造データの活用。">
+<link rel="canonical" href="https://yanzhangren.github.io/projects-ja.html">
+<link rel="alternate" hreflang="en" href="https://yanzhangren.github.io/projects.html">
+<link rel="alternate" hreflang="ja" href="https://yanzhangren.github.io/projects-ja.html">
+<link rel="alternate" hreflang="x-default" href="https://yanzhangren.github.io/projects.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="プロジェクト – 任 艶璋（Yanzhang Ren）">
+<meta property="og:description" content="VeroDepthの手法の説明と、シーメンス、インテル、バイエルでの開発。AIダッシュボード、エージェント向けツール、マルチモーダルモデルの学習、製造データの活用。">
+<meta property="og:url" content="https://yanzhangren.github.io/projects-ja.html">
+<meta property="og:image" content="https://yanzhangren.github.io/assets/images/og.png">
+<meta property="og:image:alt" content="任 艶璋、慶應義塾大学大学院博士課程。分野とプロジェクトと所属のつながりを示す図">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/images/icon.png" type="image/png" sizes="32x32">
+<link rel="icon" href="assets/images/icon.svg" type="image/svg+xml" sizes="any">
+<link rel="preload" href="assets/fonts/mona-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#content">本文へ移動</a>
+<header class="bar">
+  <a class="home" href="ja.html">任 艶璋</a>
+  <nav aria-label="ページ">
+    <a href="publications-ja.html">論文</a>
+    <a href="projects-ja.html" aria-current="page">プロジェクト</a>
+    <a href="Yanzhang-Ren-CV-ja.pdf">CV<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
+    <a class="lang" href="projects.html" lang="en" hreflang="en">English</a>
+  </nav>
+</header>
+
+<main id="main">
+<div class="head"><h1>プロジェクト</h1></div>
+
+  <section id="content" tabindex="-1" class="split">
+    <h2>研究</h2>
+    <ul class="rows">
+      <li id="verodepth">
+        <p class="meta">2026年 – 現在</p>
+        <div>
+          <h3>VeroDepth：カメラとレーダーによる深度推定</h3>
+          <p class="quiet">慶應義塾大学、指導教員：大槻知明教授</p>
+          <ul class="work three">
+            <li><h4>課題</h4><p>レーダーの反射点は、車までの距離を正確に示していても、画像上では屋根の上に見える背後の建物に重なることがあります。レーダーの情報を画像特徴に統合するだけでは、その距離がどの画素のものかという判断が明示されません。</p></li>
+            <li><h4>手法</h4><p>画素ごとに、128個の深度候補に対する確率分布を保持します。レーダーの観測は、二つのスケールで各候補の確からしさを上げ下げします。そのため、同じ列にある二つの画素が、同じ反射点に対して異なる判断を下せます。</p></li>
+            <li><h4>結果</h4><p>nuScenes（80&nbsp;mまで）の平均絶対誤差は、SemoDepthより32.9%低くなりました。nuScenes、ZJU-4DRadarCam、View-of-Delftのいずれでも、比較した手法の中で最小です。</p></li>
+          </ul>
+          <figure class="wide"><a href="assets/figures/verodepth-overview.webp"><img src="assets/figures/verodepth-overview.webp" width="2000" height="960" alt="VeroDepthの全体図。画像特徴とレーダートークンが、ストライド16と8で深度の確率分布を更新し、最終的な深度マップを出力する。同じ反射点を、車の画素は採用し、背後の建物の画素は採用しない" loading="lazy"></a><figcaption>論文の図2。レーダーの観測により、各画素の深度の確率分布を二つのスケールで更新します。画像を選択すると拡大表示します。</figcaption></figure>
+          <p class="links"><a href="https://arxiv.org/abs/2612.45033">論文</a> <a href="https://github.com/YanzhangRen/VeroDepth">コード</a> <a href="assets/bib/verodepth.bib">BibTeX</a> <a href="ja.html#verodepth">推定結果を操作して見る</a></p>
+        </div>
+      </li>
+      <li>
+        <p class="meta">2023年 – 2026年</p>
+        <div>
+          <h3>バイオインフォマティクスのための機械学習</h3>
+          <p class="quiet">修士課程での研究</p>
+          <p>状態空間モデル、グラフネットワーク、注意機構を用いて、薬物・標的相互作用と遺伝子制御ネットワークを予測する研究です。学術誌論文3編と特許1件にまとめました。</p>
+          <p class="links"><a href="publications-ja.html#cama-dti">論文一覧</a></p>
+        </div>
+      </li>
+    </ul>
+  </section>
+
+  <section class="split">
+    <h2>企業での開発</h2>
+    <ul class="rows">
+      <li id="siemens">
+        <img class="logo" src="assets/logos/siemens.svg" width="68" height="68" alt="">
+        <p class="meta">2026年11月 – 現在</p>
+        <div>
+          <h3>AIダッシュボードとプロジェクトのデジタル化</h3>
+          <p class="quiet">シーメンス株式会社、インターン（Digital Industries Strategy）</p>
+          <div class="case"><img src="assets/figures/daily-briefing.svg" width="640" height="360" alt="生成AIが日々の売上データを分析し、1ページの資料にまとめる図" loading="lazy"><ul class="points">
+          <li id="daily-briefing"><h4>AIデイリーブリーフィング</h4><p>生成AIで日々の売上データを分析し、社内配布用の1ページのビジュアル資料を作成するワークフローを開発しています。</p></li>
+          <li><h4>ダッシュボードと自動化</h4><p>売上データと計画データからPower BIのダッシュボードを作成し、定期レポートの作成を自動化しています。</p></li>
+          <li><h4>データ品質</h4><p>レポートの基になるデータの品質を改善するとともに、機械学習による売上予測を検討しています。</p></li>
+          </ul></div>
+          <ul class="tags"><li>生成AI</li><li>Power BI</li><li>Power Automate</li></ul>
+        </div>
+      </li>
+      <li id="intel">
+        <img class="logo" src="assets/logos/intel.svg" width="68" height="68" alt="">
+        <p class="meta">2025年12月 – 2026年9月</p>
+        <div>
+          <h3>エージェント向けツールとマルチモーダルモデル</h3>
+          <p class="quiet">インテル（Intel Asia-Pacific R&amp;D、中国・上海）、インターン（AIソフトウェアエンジニアリング）</p>
+          <ul class="work">
+          <li id="digital-worker"><img src="assets/figures/digital-worker.svg" width="640" height="360" alt="作業の各段階で、ルーターが再利用可能なスキルを選ぶ流れの図" loading="lazy"><h4>Digital Worker</h4><p>Claude Codeで長時間のタスクを実行・管理するPythonフレームワークを開発しました。ルーティング層が、段階ごとに再利用可能なスキルを選んで呼び出します。</p></li>
+          <li id="agent-playbook"><img src="assets/figures/agent-playbook.svg" width="640" height="360" alt="段階的な権限でスキルとガイドを共有し、利用状況を集計する図" loading="lazy"><h4>Agent Playbook</h4><p>コーディングエージェント用のスキルを管理し、ガイドを共有する社内プラットフォームを開発しました。段階的なアクセス権限と、利用状況や効率に関する自動レポートを備えています。</p></li>
+          <li id="multimodal-training"><img src="assets/figures/multimodal-training.svg" width="640" height="360" alt="テキスト、画像、追加した入力をMiniCPM-Vに与え、低ランク行列で調整する図" loading="lazy"><h4>マルチモーダル学習</h4><p>Align-AnythingのMiniCPM-V向けパイプラインを拡張し、入力モダリティの追加とLoRAによるファインチューニングに対応させました。また、GPUドライバーとoneAPIのバージョンごとに推論性能を測定しました。</p></li>
+          <li id="video-generation"><img src="assets/figures/video-generation.svg" width="640" height="360" alt="拡散モデルがノイズから動画を段階的に生成し、蒸留したモデルでは段階の数が少なくなる図" loading="lazy"><h4>動画生成</h4><p>LightX2VとComfyUIのパイプラインを再実装して推論の遅延を分析し、拡散Transformerのフローマッチングとステップ蒸留について調査しました。</p></li>
+          </ul>
+          <ul class="tags"><li>Python</li><li>PyTorch</li><li>FastAPI</li><li>React</li><li>PostgreSQL</li><li>Redis</li><li>Unsloth</li></ul>
+        </div>
+      </li>
+      <li id="bayer">
+        <img class="logo" src="assets/logos/bayer.svg" width="68" height="68" alt="">
+        <p class="meta">2025年7月 – 2025年10月</p>
+        <div>
+          <h3>製造データのダッシュボードとRAG（検索拡張生成）</h3>
+          <p class="quiet">バイエル（中国・南通、啓東サプライセンター）、インターン（ITデータアナリスト）</p>
+          <div class="case"><img src="assets/figures/plant-data.svg" width="640" height="360" alt="製造データがETLを経てダッシュボードに、文書がRAGアシスタントに送られる図" loading="lazy"><ul class="points">
+          <li><h4>製造データ</h4><p>製造の歩留まり、工程のばらつき、生産の流れをリアルタイムで追跡するPower BIダッシュボードに向けて、ETL処理を自動化しました。</p></li>
+          <li><h4>RAGと業務の自動化</h4><p>DifyでRAGアプリケーションを開発し、複数のシステムにまたがるワークフローを自動化しました。社員向けに、両者の使い方の研修も行いました。</p></li>
+          </ul></div>
+          <ul class="tags"><li>ETL</li><li>Power BI</li><li>Dify</li><li>Power Automate</li></ul>
+        </div>
+      </li>
+    </ul>
+    <p class="earlier">この節の図は簡略化した模式図で、企業のデータは含みません。</p>
+  </section>
+</main>
+
+<footer class="foot split">
+  <h2>連絡先</h2>
+  <div>
+    <ul class="out">
+      <li><a href="mailto:yanzhang.ren@outlook.com"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>yanzhang.ren@outlook.com</a></li>
+      <li><a href="https://www.linkedin.com/in/yanzhangren/"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>LinkedIn</a></li>
+      <li><a href="https://github.com/YanzhangRen"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>GitHub</a></li>
+      <li><a href="https://www.ohtsuki.ics.keio.ac.jp/home"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2v6a2 2 0 0 0 .245.96l5.51 10.08A2 2 0 0 1 18 22H6a2 2 0 0 1-1.755-2.96l5.51-10.08A2 2 0 0 0 10 8V2"/><path d="M6.453 15h11.094"/><path d="M8.5 2h7"/></svg>大槻研究室</a></li>
+      <li><a href="https://arxiv.org/abs/2612.45033"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M8 13h8"/><path d="M8 17h8"/></svg>VeroDepthの論文</a></li>
+    </ul>
+    <small>最終更新：2027年1月。ロゴは各所有者の商標です。</small>
+  </div>
+</footer>
+</body>
+</html>

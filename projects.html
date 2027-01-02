@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects – Yanzhang Ren</title>
+<meta name="description" content="How VeroDepth works, and industry projects at Siemens, Intel and Bayer: AI dashboards, agent tools, multimodal training and manufacturing data.">
+<link rel="canonical" href="https://yanzhangren.github.io/projects.html">
+<link rel="alternate" hreflang="en" href="https://yanzhangren.github.io/projects.html">
+<link rel="alternate" hreflang="ja" href="https://yanzhangren.github.io/projects-ja.html">
+<link rel="alternate" hreflang="x-default" href="https://yanzhangren.github.io/projects.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Projects – Yanzhang Ren">
+<meta property="og:description" content="How VeroDepth works, and industry projects at Siemens, Intel and Bayer: AI dashboards, agent tools, multimodal training and manufacturing data.">
+<meta property="og:url" content="https://yanzhangren.github.io/projects.html">
+<meta property="og:image" content="https://yanzhangren.github.io/assets/images/og.png">
+<meta property="og:image:alt" content="Yanzhang Ren, Ph.D. student at Keio University, beside a map of fields, projects and places of work">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/images/icon.png" type="image/png" sizes="32x32">
+<link rel="icon" href="assets/images/icon.svg" type="image/svg+xml" sizes="any">
+<link rel="preload" href="assets/fonts/mona-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="bar">
+  <a class="home" href="index.html">Yanzhang Ren</a>
+  <nav aria-label="Pages">
+    <a href="publications.html">Publications</a>
+    <a href="projects.html" aria-current="page">Projects</a>
+    <a href="Yanzhang-Ren-CV.pdf">CV<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
+    <a class="lang" href="projects-ja.html" lang="ja" hreflang="ja">日本語</a>
+  </nav>
+</header>
+
+<main id="main">
+<div class="head"><h1>Projects</h1></div>
+
+  <section id="content" tabindex="-1" class="split">
+    <h2>Research</h2>
+    <ul class="rows">
+      <li id="verodepth">
+        <p class="meta">2026 – Now</p>
+        <div>
+          <h3>VeroDepth: distance from a camera and radar</h3>
+          <p class="quiet">Keio University, with Prof. Tomoaki Ohtsuki</p>
+          <ul class="work three">
+            <li><h4>Problem</h4><p>A radar return can give an accurate distance to a car and still land on the building above its roof. Fusing radar into image features leaves that decision implicit.</p></li>
+            <li><h4>Method</h4><p>Each pixel keeps a distribution over 128 candidate depths. Radar raises or lowers the support of each candidate at two scales, so two pixels in the same column can answer the same return differently.</p></li>
+            <li><h4>Result</h4><p>On nuScenes at 80 m, mean absolute error is 32.9% lower than SemoDepth. It is the lowest among the compared methods on nuScenes, ZJU-4DRadarCam and View-of-Delft.</p></li>
+          </ul>
+          <figure class="wide"><a href="assets/figures/verodepth-overview.webp"><img src="assets/figures/verodepth-overview.webp" width="2000" height="960" alt="VeroDepth overview. Image features and radar tokens revise a depth belief at strides 16 and 8 before the final depth map. The same radar return supports the car and is rejected by the building behind it." loading="lazy"></a><figcaption>Figure 2 of the paper: radar revises the depth belief of every pixel at two scales. Select it to enlarge.</figcaption></figure>
+          <p class="links"><a href="https://arxiv.org/abs/2612.45033">Paper</a> <a href="https://github.com/YanzhangRen/VeroDepth">Code</a> <a href="assets/bib/verodepth.bib">BibTeX</a> <a href="index.html#verodepth">Try it</a></p>
+        </div>
+      </li>
+      <li>
+        <p class="meta">2023 – 2026</p>
+        <div>
+          <h3>Machine learning for bioinformatics</h3>
+          <p class="quiet">Master’s research</p>
+          <p>State space models, graph networks and attention for predicting drug–target interactions and gene regulatory networks. Three journal papers and one patent.</p>
+          <p class="links"><a href="publications.html#cama-dti">Papers</a></p>
+        </div>
+      </li>
+    </ul>
+  </section>
+
+  <section class="split">
+    <h2>Industry</h2>
+    <ul class="rows">
+      <li id="siemens">
+        <img class="logo" src="assets/logos/siemens.svg" width="68" height="68" alt="">
+        <p class="meta">11/2026 – Now</p>
+        <div>
+          <h3>AI dashboards and project digitalisation</h3>
+          <p class="quiet">Siemens K.K., Intern, Digital Industries Strategy, Japan</p>
+          <div class="case"><img src="assets/figures/daily-briefing.svg" width="640" height="360" alt="Diagram: generative AI analysis turns daily sales data into a one-page briefing" loading="lazy"><ul class="points">
+          <li id="daily-briefing"><h4>Daily briefing</h4><p>I am developing a generative AI workflow that analyses daily sales figures and produces a one-page visual briefing for internal distribution.</p></li>
+          <li><h4>Dashboards and automation</h4><p>I build Power BI dashboards from sales and planning data and automate recurring reports.</p></li>
+          <li><h4>Data quality</h4><p>I improve the quality of the data behind these reports and explore machine learning for sales forecasting.</p></li>
+          </ul></div>
+          <ul class="tags"><li>Generative AI</li><li>Power BI</li><li>Power Automate</li></ul>
+        </div>
+      </li>
+      <li id="intel">
+        <img class="logo" src="assets/logos/intel.svg" width="68" height="68" alt="">
+        <p class="meta">12/2025 – 09/2026</p>
+        <div>
+          <h3>Agent tools and multimodal models</h3>
+          <p class="quiet">Intel Asia-Pacific R&amp;D, AI Software Engineering Intern, Shanghai</p>
+          <ul class="work">
+          <li id="digital-worker"><img src="assets/figures/digital-worker.svg" width="640" height="360" alt="Diagram: each stage of a long task goes through a router that selects a reusable skill" loading="lazy"><h4>Digital Worker</h4><p>I built a Python framework that orchestrates long-running tasks in Claude Code, with a routing layer that selects and invokes a reusable skill at each stage.</p></li>
+          <li id="agent-playbook"><img src="assets/figures/agent-playbook.svg" width="640" height="360" alt="Diagram: users with different access tiers use shared skills and guides, and usage reports come out" loading="lazy"><h4>Agent Playbook</h4><p>I developed an internal platform for managing coding-agent skills and sharing guides, with tiered access control and automated reports on adoption and efficiency.</p></li>
+          <li id="multimodal-training"><img src="assets/figures/multimodal-training.svg" width="640" height="360" alt="Diagram: text, images and added inputs enter MiniCPM-V, which is adapted with a low-rank update" loading="lazy"><h4>Multimodal training</h4><p>I extended the MiniCPM-V pipelines in Align-Anything to more input modalities and LoRA fine-tuning, and benchmarked inference across GPU driver and oneAPI versions.</p></li>
+          <li id="video-generation"><img src="assets/figures/video-generation.svg" width="640" height="360" alt="Diagram: diffusion steps turn noise into video, and a distilled model needs fewer steps" loading="lazy"><h4>Video generation</h4><p>I reimplemented pipelines in LightX2V and ComfyUI to profile inference latency, and studied flow matching and step distillation for diffusion transformers.</p></li>
+          </ul>
+          <ul class="tags"><li>Python</li><li>PyTorch</li><li>FastAPI</li><li>React</li><li>PostgreSQL</li><li>Redis</li><li>Unsloth</li></ul>
+        </div>
+      </li>
+      <li id="bayer">
+        <img class="logo" src="assets/logos/bayer.svg" width="68" height="68" alt="">
+        <p class="meta">07/2025 – 10/2025</p>
+        <div>
+          <h3>Manufacturing dashboards and retrieval-augmented generation</h3>
+          <p class="quiet">Bayer China, IT Data Analyst Intern, Qidong Supply Center</p>
+          <div class="case"><img src="assets/figures/plant-data.svg" width="640" height="360" alt="Diagram: production data flow through ETL to a live dashboard, and documents to a retrieval-augmented assistant" loading="lazy"><ul class="points">
+          <li><h4>Production data</h4><p>I automated the ETL workflows behind real-time Power BI dashboards that track manufacturing yield, process variation and production flow.</p></li>
+          <li><h4>RAG and automation</h4><p>I built retrieval-augmented generation applications in Dify, automated workflows across systems, and trained staff to use both.</p></li>
+          </ul></div>
+          <ul class="tags"><li>ETL</li><li>Power BI</li><li>Dify</li><li>Power Automate</li></ul>
+        </div>
+      </li>
+    </ul>
+    <p class="earlier">Diagrams in this section are simplified drawings and contain no company data.</p>
+  </section>
+</main>
+
+<footer class="foot split">
+  <h2>Contact</h2>
+  <div>
+    <ul class="out">
+      <li><a href="mailto:yanzhang.ren@outlook.com"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>yanzhang.ren@outlook.com</a></li>
+      <li><a href="https://www.linkedin.com/in/yanzhangren/"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>LinkedIn</a></li>
+      <li><a href="https://github.com/YanzhangRen"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>GitHub</a></li>
+      <li><a href="https://www.ohtsuki.ics.keio.ac.jp/home"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2v6a2 2 0 0 0 .245.96l5.51 10.08A2 2 0 0 1 18 22H6a2 2 0 0 1-1.755-2.96l5.51-10.08A2 2 0 0 0 10 8V2"/><path d="M6.453 15h11.094"/><path d="M8.5 2h7"/></svg>Ohtsuki Laboratory</a></li>
+      <li><a href="https://arxiv.org/abs/2612.45033"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M8 13h8"/><path d="M8 17h8"/></svg>VeroDepth paper</a></li>
+    </ul>
+    <small>Last updated January 2027. Logos are trademarks of their owners.</small>
+  </div>
+</footer>
+</body>
+</html>
